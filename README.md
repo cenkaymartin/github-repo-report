@@ -2,7 +2,7 @@
 
 A small PowerShell script that uses the **GitHub REST API** to list a user's public repositories and save them as a CSV report.
 
-I built it to practise PowerShell automation and working with REST APIs, two skills I use in system administration.
+I built it with AI assistance to practise PowerShell automation and working with REST APIs, two skills I use in system administration.
 
 ## What it shows
 
